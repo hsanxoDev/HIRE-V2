@@ -1,0 +1,203 @@
+/* --- GLOBAL --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #111;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Canvas Background Fix */
+#particleCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(circle at center, #000010, #000015, #000020);
+  overflow: hidden;
+  pointer-events: none; /* ✅ Fix: allows clicks through the animation */
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 15px;
+  margin: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #00ff7f;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.highlight {
+  color: #00ff7f;
+}
+
+.subtitle {
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.cta-btn {
+  margin-top: 30px;
+  background: #00ff7f;
+  color: #000;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  background: #00ff9f;
+}
+
+/* --- JOBS --- */
+.search-box {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.job-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  padding: 15px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.job-card:hover {
+  background: rgba(0,255,127,0.1);
+  transform: translateY(-5px);
+}
+
+/* --- COMPANIES --- */
+.company-carousel {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  padding: 40px;
+}
+
+.company-card {
+  min-width: 250px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+.company-card img {
+  max-width: 100px;
+  margin-bottom: 10px;
+}
+
+/* --- ABOUT --- */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+  gap: 40px;
+}
+
+.about-image img {
+  border-radius: 10px;
+  max-width: 400px;
+}
+
+/* === MODERN SEARCH BAR === */
+.search-box {
+  margin: 100px auto 40px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px 30px;
+  border-radius: 50px;
+  width: fit-content;
+  box-shadow: 0 4px 20px rgba(0, 255, 127, 0.1);
+  transition: all 0.4s ease;
+  backdrop-filter: blur(10px);
+}
+
+.search-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 25px rgba(0, 255, 127, 0.3);
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 1rem;
+  padding: 12px 18px;
+  border-radius: 25px;
+  width: 220px;
+}
+
+.search-box input::placeholder {
+  color: #ccc;
+}
+
+.search-box button {
+  background: linear-gradient(135deg, #00ff7f, #00ffa6);
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 255, 127, 0.4);
+}
+
+.search-box button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #00ffa6, #00ffcc);
+  box-shadow: 0 6px 15px rgba(0, 255, 127, 0.6);
+}

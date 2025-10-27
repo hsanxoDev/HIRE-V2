@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIRE — Job Portal for Undergraduates</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#" id="homeLink">Home</a></li>
+      <li><a href="#" id="jobsLink">Jobs</a></li>
+      <li><a href="#" id="companiesLink">Companies</a></li>
+      <li><a href="#" id="aboutLink">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home / Hero Section -->
+  <section id="mainSection" class="hero-section">
+    <div class="hero-content">
+      <h1>Welcome to <span class="highlight">HIRE</span></h1>
+      <p class="subtitle">Find opportunities for undergraduates and graduates across the Philippines 🇵🇭</p>
+      <button id="exploreBtn" class="cta-btn">Explore Jobs</button>
+    </div>
+  </section>
+
+  <!-- Jobs Section -->
+  <section id="jobsSection" style="display: none;">
+    <h2>Latest Openings in the Philippines 🇵🇭</h2>
+    <div class="search-box">
+      <input type="text" id="keyword" placeholder="Search jobs (e.g., barista, intern)">
+      <input type="text" id="location" placeholder="City (optional)">
+      <button id="searchBtn">Search</button>
+    </div>
+    <div id="jobList" class="job-list"></div>
+  </section>
+
+  <!-- COMPANIES SECTION -->
+<section id="companiesSection" style="display: none;">
+  <h2>Top Hiring Companies in the Philippines 🇵🇭</h2>
+  <div class="company-carousel">
+
+    <div class="company-card">
+      <img src="assets/logos/jabibe.png" alt="Jollibee Foods Corporation" />
+      <p><strong>Jollibee Foods Corporation</strong><br>
+      The largest fast-food chain in the Philippines, known for its strong workforce and management programs.</p>
+    </div>
+
+    <div class="company-card">
+      <img src="assets/logos/pldt.png" alt="PLDT" />
+      <p><strong>PLDT Inc.</strong><br>
+      The country’s leading telecommunications and digital services provider.</p>
+    </div>
+
+    <div class="company-card">
+      <img src="assets/logos/ayala.png" alt="Ayala Corporation" />
+      <p><strong>Ayala Corporation</strong><br>
+      One of the Philippines’ oldest and largest conglomerates with ventures in real estate, telecom, and banking.</p>
+    </div>
+
+    <div class="company-card">
+      <img src="assets/logos/sm.png" alt="SM Investments Corporation" />
+      <p><strong>SM Investments Corporation</strong><br>
+      Leading retail, banking, and property company providing thousands of local employment opportunities.</p>
+    </div>
+
+    <div class="company-card">
+      <img src="assets/logos/globe.png" alt="Globe Telecom" />
+      <p><strong>Globe Telecom</strong><br>
+      One of the country’s top mobile network operators with initiatives supporting digital upskilling.</p>
+    </div>
+
+    <div class="company-card">
+      <img src="assets/logos/sanmig.png" alt="San Miguel Corporation" />
+      <p><strong>San Miguel Corporation</strong><br>
+      Diversified conglomerate engaged in food, beverages, energy, and infrastructure development.</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- About Section -->
+  <section id="aboutSection" style="display: none;">
+    <h2>About HIRE</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>HIRE connects undergraduates and graduates in the Philippines to real job opportunities — from internships to full-time work.</p>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Teamwork">
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
